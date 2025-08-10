@@ -1,38 +1,36 @@
 
 class Heroi {
-  constructor(nome, idade, tipo) {
-    this.nome = nome;
-    this.idade = idade;
-    this.tipo = tipo;
+  constructor(name, age, type) {
+    this.name = name
+    this.age = age
+    this.type = type
   }
 
   atacar() {
     let ataque;
 
-    if (this.tipo === "mago") {
-      ataque = "magia";
-    } else if (this.tipo === "guerreiro") {
-      ataque = "espada";
-    } else if (this.tipo === "monge") {
-      ataque = "artes marciais";
-    } else if (this.tipo === "ninja") {
-      ataque = "shuriken";
+    if (this.type === "mago") {
+      ataque = "magia"
+    } else if (this.type === "guerreiro") {
+      ataque = "espada"
+    } else if (this.type === "monge") {
+      ataque = "artes marciais"
+    } else if (this.type === "ninja") {
+      ataque = "shuriken"
     } else {
-      ataque = "ataque desconhecido";
+      ataque = "ataque desconhecido"
     }
 
-    console.log(`O ${this.tipo} atacou usando ${ataque}`);
+    console.log(`O ${this.type} atacou usando ${ataque}`)
   }
 }
 
-// Criando heróis de exemplo
-const heroi1 = new Heroi("Gandalf", 150, "mago");
-const heroi2 = new Heroi("Arthur", 35, "guerreiro");
-const heroi3 = new Heroi("Li Shen", 40, "monge");
-const heroi4 = new Heroi("Hanzo", 28, "ninja");
+const heroi1 = new Heroi("Reikkan", 20 ,"mago")
+const heroi2 = new Heroi("Sageharo",50 ,"guerreiro")
+const heroi3 = new Heroi("Domank", 190 ,"monge")
+const heroi4 = new Heroi("Fink", 34 ,"ninja")
 
-// Chamando o método atacar
-heroi1.atacar();
-heroi2.atacar();
-heroi3.atacar();
-heroi4.atacar();
+heroi1.atacar()
+heroi2.atacar()
+heroi3.atacar()
+heroi4.atacar()
